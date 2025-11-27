@@ -1,0 +1,86 @@
+╔══════════════════════════════════════════════════════════════╗
+║                     ¡BIENVENIDO! 👋                         ║
+║          Generador de PDFs de Devolución de Correcciones    ║
+╚══════════════════════════════════════════════════════════════╝
+
+Este script toma tu archivo Excel (Entregas.xlsx) y genera un PDF
+individual para cada alumno con su devolución de corrección.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🚀 INICIO RÁPIDO (3 pasos):
+
+1. Ejecuta: instalar_dependencias.bat
+   (solo necesitas hacerlo una vez)
+
+2. Ejecuta: generar_pdfs.bat
+
+3. ¡Listo! Tus PDFs están en la carpeta "devolucion/"
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📁 ARCHIVOS EN ESTA CARPETA:
+
+📄 Entregas.xlsx
+   → Tu archivo Excel con los datos de los alumnos
+
+🔧 SCRIPTS PRINCIPALES:
+   generar_pdfs.bat ............... Genera los PDFs (doble clic)
+   instalar_dependencias.bat ...... Instala lo necesario (primera vez)
+   generar_pdfs.py ................ Script Python principal
+
+📚 DOCUMENTACIÓN:
+   LEEME_PRIMERO.txt .............. Este archivo
+   INICIO_RAPIDO.txt .............. Guía paso a paso
+   README.md ...................... Documentación completa
+   EJEMPLO_ESTRUCTURA_EXCEL.md .... Formato del Excel
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✨ CARACTERÍSTICAS DE LOS PDFs:
+
+✓ Un PDF por cada alumno
+✓ Formato profesional A4
+✓ Incluye: Nombre, Nota, Resumen, Fortalezas, Recomendaciones
+✓ Diseño limpio y fácil de leer
+✓ Fecha de generación automática
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📋 REQUISITOS DEL EXCEL:
+
+Tu archivo Entregas.xlsx debe tener estas columnas:
+
+   ✓ Alumno ...................... OBLIGATORIO
+   ○ Nota ........................ Opcional
+   ○ Resumen por criterios ....... Opcional
+   ○ Fortalezas .................. Opcional
+   ○ Recomendaciones ............. Opcional
+
+Lee EJEMPLO_ESTRUCTURA_EXCEL.md para ver un ejemplo detallado.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+❓ ¿NECESITAS AYUDA?
+
+Si tienes problemas, lee estos archivos en orden:
+   1. INICIO_RAPIDO.txt
+   2. EJEMPLO_ESTRUCTURA_EXCEL.md
+   3. README.md
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🎯 BASADO EN:
+
+Este script replica la funcionalidad de exportación a PDF del
+proyecto de corrección automática ubicado en:
+E:\ESCRITORIO\programar\2025\correcion-automatica\proyecto-correccion
+
+Usa la misma biblioteca (reportlab) y estilos similares para
+mantener consistencia en el formato de las devoluciones.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+¡Listo para empezar! Ejecuta: instalar_dependencias.bat
+
+╚══════════════════════════════════════════════════════════════╝

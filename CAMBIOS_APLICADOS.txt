@@ -1,0 +1,94 @@
+╔══════════════════════════════════════════════════════════════╗
+║              CAMBIOS APLICADOS - VERSION 2.1                 ║
+╚══════════════════════════════════════════════════════════════╝
+
+📋 RESUMEN DE CORRECCIONES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. PIE DE PÁGINA SIMPLIFICADO
+   ❌ Antes: "Generado el 26/11/2025"
+   ✅ Ahora: "26/11/2025"
+
+2. PARSER DE RECOMENDACIONES MEJORADO
+   ✅ Detecta formato numerado: 1. Texto2. Texto
+   ✅ Detecta formato con emojis: 🛠️ Texto🛠️ Texto
+   ✅ Maneja múltiples variantes de emojis
+   ✅ Sin más bullets raros ni problemas de formato
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🔧 DETALLES TÉCNICOS
+
+FORMATOS DETECTADOS AUTOMÁTICAMENTE:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Formato 1: Números
+   Entrada: "1. Texto2. Texto3. Texto"
+   Salida:  1. Texto
+            2. Texto
+            3. Texto
+
+Formato 2: Emoji 🛠️
+   Entrada: "🛠️ Texto🛠️ Texto🛠️ Texto"
+   Salida:  1. Texto
+            2. Texto
+            3. Texto
+
+Formato 3: Emoji 🔧
+   Entrada: "🔧 Texto🔧 Texto"
+   Salida:  1. Texto
+            2. Texto
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📊 CASOS CORREGIDOS
+
+• Bruno Borgna: Tenía formato 🛠️ (emojis)
+  ✅ Ahora se parsea correctamente
+
+• Iara Selene Araya: Tenía formato 1. (números)
+  ✅ Ya funcionaba, sigue funcionando
+
+• Otros alumnos con diferentes formatos
+  ✅ Todos se normalizan a lista numerada
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🚀 PRÓXIMOS PASOS
+
+1. Ejecuta: python generar_pdfs.py
+   (Los PDFs anteriores en devolucion/ se sobrescribirán)
+
+2. Verifica los PDFs de:
+   - Bruno Borgna
+   - Iara Selene Araya
+   - Cualquier otro que tuviera problemas
+
+3. Confirma que:
+   ✓ El pie de página solo muestre la fecha
+   ✓ Las recomendaciones estén numeradas correctamente
+   ✓ No haya bullets raros (• con texto cortado)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📁 ARCHIVOS MODIFICADOS
+
+• generar_pdfs.py
+  - Función parsear_recomendaciones() mejorada
+  - Pie de página simplificado
+
+• MEJORAS_APLICADAS.md
+  - Actualizado con versión 2.1
+
+• CAMBIOS_APLICADOS.txt
+  - Este archivo (nuevo)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✅ TODO LISTO PARA EJECUTAR
+
+Solo ejecuta: python generar_pdfs.py
+
+O doble clic en: generar_pdfs.bat
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━

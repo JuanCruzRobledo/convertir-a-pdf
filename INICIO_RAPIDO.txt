@@ -1,0 +1,74 @@
+╔══════════════════════════════════════════════════════════════╗
+║         GENERADOR DE PDFs - GUÍA DE INICIO RÁPIDO          ║
+╚══════════════════════════════════════════════════════════════╝
+
+📌 PASOS PARA GENERAR TUS PDFs:
+
+1️⃣  INSTALAR DEPENDENCIAS (solo la primera vez)
+   → Doble clic en: instalar_dependencias.bat
+
+   O manualmente desde la terminal:
+   → pip install openpyxl reportlab
+
+2️⃣  VERIFICAR TU EXCEL
+   → Asegúrate de que Entregas.xlsx tenga:
+      ✓ Primera fila con nombres de columnas
+      ✓ Columna "Alumno" (obligatoria)
+      ✓ Columnas opcionales: "Nota", "Resumen por criterios",
+        "Fortalezas", "Recomendaciones"
+
+   → Lee EJEMPLO_ESTRUCTURA_EXCEL.md para más detalles
+
+3️⃣  GENERAR LOS PDFs
+   → Doble clic en: generar_pdfs.bat
+
+   O manualmente desde la terminal:
+   → python generar_pdfs.py
+
+4️⃣  ENCONTRAR TUS PDFs
+   → Los PDFs estarán en la carpeta: devolucion/
+   → Cada PDF se llama: Apellido_Nombre_devolucion.pdf
+
+═══════════════════════════════════════════════════════════════
+
+⚠️  SOLUCIÓN DE PROBLEMAS:
+
+❌ Error: "No module named 'openpyxl'"
+   → Ejecuta: instalar_dependencias.bat
+
+❌ Error: "No se encontraron archivos Excel"
+   → Asegúrate de que el Excel esté en esta carpeta
+   → Verifica que tenga extensión .xlsx
+
+❌ Los PDFs están vacíos o sin datos
+   → Verifica los nombres de las columnas en el Excel
+   → Deben ser exactamente: "Alumno", "Nota", etc.
+   → Lee: EJEMPLO_ESTRUCTURA_EXCEL.md
+
+═══════════════════════════════════════════════════════════════
+
+📚 DOCUMENTACIÓN COMPLETA:
+
+→ README.md - Documentación detallada
+→ EJEMPLO_ESTRUCTURA_EXCEL.md - Formato del Excel
+→ generar_pdfs.py - El script principal (editable)
+
+═══════════════════════════════════════════════════════════════
+
+✨ FUNCIONALIDADES DEL PDF:
+
+✓ Diseño profesional formato A4
+✓ Título y nombre del alumno destacado
+✓ Nota resaltada en verde
+✓ Secciones con emojis (📌 💡 🛠️)
+✓ Respeta saltos de línea del Excel
+✓ Pie de página con fecha de generación
+
+═══════════════════════════════════════════════════════════════
+
+🎯 BASADO EN:
+
+Este script replica la funcionalidad de exportación a PDF del
+proyecto de corrección automática.
+
+═══════════════════════════════════════════════════════════════

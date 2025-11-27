@@ -1,0 +1,129 @@
+╔══════════════════════════════════════════════════════════════╗
+║             VISTA PREVIA DEL PDF GENERADO                   ║
+╚══════════════════════════════════════════════════════════════╝
+
+Así se verá cada PDF generado para los alumnos:
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+                                                        (A4)
+┌────────────────────────────────────────────────────────────┐
+│                                                            │
+│                                                            │
+│                 Devolución de Corrección                   │
+│               ═══════════════════════════                  │
+│                                                            │
+│                                                            │
+│  Alumno: García, Juan                                      │
+│                                                            │
+│                     Nota Final: 85/100                     │
+│                                                            │
+│                                                            │
+│  📌 Resumen por Criterios                                  │
+│  ─────────────────────────                                 │
+│                                                            │
+│  Criterio 1 (30 pts): 25/30 - Buena implementación        │
+│  Criterio 2 (40 pts): 35/40 - Código limpio               │
+│  Criterio 3 (30 pts): 28/30 - Documentación clara         │
+│                                                            │
+│                                                            │
+│  💡 Fortalezas Detectadas                                  │
+│  ─────────────────────────                                 │
+│                                                            │
+│  - Código bien estructurado y organizado                   │
+│  - Buen uso de comentarios                                 │
+│  - Implementación correcta de los patrones solicitados     │
+│                                                            │
+│                                                            │
+│  🛠️ Recomendaciones                                        │
+│  ──────────────────                                        │
+│                                                            │
+│  - Mejorar el manejo de errores en las validaciones       │
+│  - Agregar más casos de prueba unitarios                   │
+│  - Optimizar el algoritmo de búsqueda                      │
+│                                                            │
+│                                                            │
+│                                                            │
+│                                                            │
+│                                                            │
+│                    Generado el 26/11/2025                  │
+│                                                            │
+└────────────────────────────────────────────────────────────┘
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🎨 CARACTERÍSTICAS DEL DISEÑO:
+
+✓ Título centrado y destacado
+✓ Nombre del alumno en negrita
+✓ Nota destacada en verde y centrada
+✓ Secciones con íconos (emojis)
+✓ Separadores visuales entre secciones
+✓ Pie de página con fecha
+✓ Márgenes de 15mm en todos los lados
+✓ Fuente: Helvetica (profesional y legible)
+✓ Tamaño de letra: 12pt (contenido), 14pt (nota), 16pt (títulos)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📋 SECCIONES INCLUIDAS:
+
+1. Título del documento
+   → "Devolución de Corrección"
+
+2. Datos del alumno
+   → Nombre completo del alumno
+
+3. Nota (si está en el Excel)
+   → Destacada en verde y centrada
+   → Ejemplo: "85/100", "9.5/10", etc.
+
+4. Resumen por criterios (si está en el Excel)
+   → Con ícono 📌
+   → Desglose detallado de la evaluación
+
+5. Fortalezas (si está en el Excel)
+   → Con ícono 💡
+   → Puntos fuertes identificados
+
+6. Recomendaciones (si está en el Excel)
+   → Con ícono 🛠️
+   → Sugerencias de mejora
+
+7. Pie de página
+   → Fecha de generación del PDF
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+💾 NOMBRE DE ARCHIVO:
+
+Cada PDF se guarda como:
+   → García_Juan_devolucion.pdf
+   → Pérez_María_devolucion.pdf
+   → (Se eliminan espacios y comas del nombre)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📂 UBICACIÓN:
+
+Todos los PDFs se guardan en:
+   E:\ESCRITORIO\programar\2025\convertir-planilla-en-pdf\devolucion\
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✨ NOTAS ESPECIALES:
+
+• Si una sección está vacía en el Excel, no aparece en el PDF
+• Los saltos de línea del Excel se respetan en el PDF
+• El diseño es responsive (se adapta al contenido)
+• Formato profesional apto para entregar a estudiantes
+• Compatible con todos los lectores PDF
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🔗 BASADO EN:
+
+Este diseño replica el estilo de exportación a PDF del proyecto
+de corrección automática, manteniendo consistencia visual y
+profesionalismo en las devoluciones.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
